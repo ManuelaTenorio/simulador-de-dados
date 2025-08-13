@@ -1,19 +1,29 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simulador de Dados</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Simulador de Dados</title>
+  <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
-    <h1>🎲 Simulador de Dados</h1>
-    
-    <div class="container">
-        <button onclick="rolarDado()">Rolar Dado</button>
-        <p id="resultado">Clique no botão para rolar o dado!</p>
-    </div>
+  <main class="app">
+    <h1>Simulador de Dados</h1>
 
-    <script src="script.js"></script>
+    <section class="mesa" aria-label="Mesa de rolagem">
+      <div class="dados" role="group" aria-label="Dois dados">
+        <div class="dado" id="dado1" aria-live="polite" aria-label="Dado 1">⚀</div>
+        <div class="dado" id="dado2" aria-live="polite" aria-label="Dado 2">⚀</div>
+      </div>
+
+      <button id="btn-rolar" class="btn" aria-label="Iniciar rolagem dos dados">
+        Iniciar rolagem
+      </button>
+
+      <p class="resultado" id="resultado" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
